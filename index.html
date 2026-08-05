@@ -1,0 +1,964 @@
+<!DOCTYPE html>
+
+
+
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <title>MotoGuardian</title>
+
+</head>
+
+<body>
+
+    <!--================ NAVBAR =================-->
+
+    <nav class="navbar navbar-expand-lg fixed-top navbar-dark">
+
+        <div class="container">
+
+            <a class="navbar-brand d-flex align-items-center" href="#">
+
+                
+
+                <div>
+
+                    <h4>Moto<span>Guardian</span></h4>
+                    <small>PROTEGE LO QUE TE MUEVE</small>
+
+                </div>
+
+            </a>
+
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a href="#inicio" class="nav-link active" data-i18n="navHome">Inicio</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a href="#caracteristicas" class="nav-link" data-i18n="navFeatures">Características</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a href="#funciona" class="nav-link" data-i18n="navHowItWorks">Cómo funciona</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a href="#especificaciones" class="nav-link" data-i18n="navSpecs">Especificaciones</a>
+                    </li>
+
+                </ul>
+
+                <button id="langToggle" class="btn btn-outline-light ms-lg-3" type="button">EN</button>
+
+                <a href="#comprar" class="btn btn-comprar ms-lg-3" data-i18n="navBuy">
+
+                    <i class="bi bi-cart3"></i>
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+    <!--================ HERO =================-->
+
+    <section class="hero" id="inicio">
+
+        <div class="container">
+
+            <div class="row align-items-center min-vh-100">
+
+                <!-- Texto -->
+
+                <div class="col-lg-5">
+
+                    <p class="subtitulo" data-i18n="heroSubtitle">
+
+                        SEGURIDAD INTELIGENTE PARA MOTOCICLETAS
+
+                    </p>
+
+                    <h1 data-i18n="heroTitle">
+
+                        PROTECCIÓN
+                        <span>INTELIGENTE</span>
+                        PARA TU MOTO
+
+                    </h1>
+
+                    <h2 data-i18n="heroBrand">MotoGuardian</h2>
+
+                    <p class="descripcion" data-i18n="heroDescription">
+
+                        Detecta intentos de robo, graba automáticamente con su
+                        cámara retráctil de 360°, envía alertas en tiempo real
+                        y comparte tu ubicación cuando más la necesitas.
+
+                    </p>
+
+                    <ul class="lista">
+
+                        <li data-i18n="heroFeature1"><i class="bi bi-check-circle-fill"></i> Alarma Inteligente</li>
+
+                        <li data-i18n="heroFeature2"><i class="bi bi-check-circle-fill"></i> Cámara Retráctil 360°</li>
+
+                        <li data-i18n="heroFeature3"><i class="bi bi-check-circle-fill"></i> GPS en Tiempo Real</li>
+
+                        <li data-i18n="heroFeature4"><i class="bi bi-check-circle-fill"></i> Modo Taller</li>
+
+                        <li data-i18n="heroFeature5"><i class="bi bi-check-circle-fill"></i> Hasta 3 meses de batería</li>
+
+                    </ul>
+
+                    <div class="precio">
+
+                        <small data-i18n="heroPriceLabel">Precio especial de lanzamiento</small>
+
+                        <h3 data-i18n="heroPriceAmount">$249.900 COP</h3>
+
+                        <span data-i18n="heroPriceDiscount">$299.900</span>
+
+                    </div>
+
+                    <div class="botones">
+
+                        <a href="#" class="btn btn-verde" data-i18n="heroButtonBuy">
+
+                            Comprar Ahora
+
+                        </a>
+
+                        <a href="#" class="btn btn-outline-light" data-i18n="heroButtonWatch">
+
+                            Ver Video
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <!-- Imagen -->
+
+                <div class="col-lg-7 text-center">
+
+                    <img src="img/principal.png" class="img-fluid producto">
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+    <!--=========================================
+SECTION 2 - CARACTERÍSTICAS
+==========================================-->
+
+    <section class="features" id="caracteristicas">
+
+        <div class="container">
+
+            <div class="section-title">
+
+                <span data-i18n="featuresSectionSpan">¿POR QUÉ ELEGIR MOTOGUARDIAN?</span>
+
+                <h2 data-i18n="featuresSectionHeading">Todo lo que necesitas para proteger tu motocicleta</h2>
+
+                <p data-i18n="featuresSectionText">
+                    Tecnología inteligente diseñada para brindarte seguridad,
+                    tranquilidad y control desde cualquier lugar.
+                </p>
+
+            </div>
+
+            <div class="row g-4">
+
+                <div class="col-lg-4 col-md-6">
+
+                    <div class="feature-card">
+
+                        <div class="icon">
+
+                            <i class="bi bi-bell-fill"></i>
+
+                        </div>
+
+                        <h4 data-i18n="featureCard1Title">Alerta Inmediata</h4>
+
+                        <p data-i18n="featureCard1Text">
+                            Detecta movimientos, golpes o intentos de robo y envía
+                            una notificación instantánea a tu celular.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+
+                    <div class="feature-card">
+
+                        <div class="icon">
+
+                            <i class="bi bi-camera-video-fill"></i>
+
+                        </div>
+
+                        <h4 data-i18n="featureCard2Title">Cámara 360° Retráctil</h4>
+
+                        <p data-i18n="featureCard2Text">
+                            La cámara permanece oculta y se despliega automáticamente
+                            para grabar todo el entorno.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+
+                    <div class="feature-card">
+
+                        <div class="icon">
+
+                            <i class="bi bi-geo-alt-fill"></i>
+
+                        </div>
+
+                        <h4 data-i18n="featureCard3Title">Ubicación GPS</h4>
+
+                        <p data-i18n="featureCard3Text">
+                            Consulta la ubicación exacta de tu motocicleta en tiempo
+                            real desde la aplicación móvil.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+
+                    <div class="feature-card">
+
+                        <div class="icon">
+
+                            <i class="bi bi-shield-check"></i>
+
+                        </div>
+
+                        <h4 data-i18n="featureCard4Title">Modo Taller</h4>
+
+                        <p data-i18n="featureCard4Text">
+                            Guarda el recorrido, velocidad y tiempo de uso cuando
+                            dejas la moto en mantenimiento.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+
+                    <div class="feature-card">
+
+                        <div class="icon">
+
+                            <i class="bi bi-battery-charging"></i>
+
+                        </div>
+
+                        <h4 data-i18n="featureCard5Title">Batería Inteligente</h4>
+
+                        <p data-i18n="featureCard5Text">
+                            Hasta tres meses de autonomía con carga rápida USB-C y
+                            bajo consumo energético.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+
+                    <div class="feature-card">
+
+                        <div class="icon">
+
+                            <i class="bi bi-cloud-check-fill"></i>
+
+                        </div>
+
+                        <h4 data-i18n="featureCard6Title">Respaldo en la Nube</h4>
+
+                        <p data-i18n="featureCard6Text">
+                            Videos, eventos y ubicaciones se almacenan de forma
+                            segura para consultarlos cuando quieras.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!--=========================================
+SECTION 3 - CÓMO FUNCIONA
+==========================================-->
+
+<section class="how-it-works" id="funciona">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <span data-i18n="howSectionSpan">TECNOLOGÍA INTELIGENTE</span>
+
+            <h2 data-i18n="howSectionHeading">¿Cómo funciona MotoGuardian?</h2>
+
+            <p data-i18n="howSectionText">
+                Todo el proceso ocurre automáticamente para mantener tu motocicleta protegida las 24 horas del día.
+            </p>
+
+        </div>
+
+        <div class="timeline">
+
+            <div class="step">
+
+                <div class="circle">
+                    <i class="bi bi-radar"></i>
+                </div>
+
+                <span class="number">01</span>
+
+                <h4 data-i18n="step1Title">Detecta</h4>
+
+                <p data-i18n="step1Text">
+                    Los sensores identifican golpes, vibraciones,
+                    movimiento o intentos de manipulación.
+                </p>
+
+            </div>
+
+            <div class="line"></div>
+
+            <div class="step">
+
+                <div class="circle">
+                    <i class="bi bi-camera-video-fill"></i>
+                </div>
+
+                <span class="number">02</span>
+
+                <h4 data-i18n="step2Title">Graba</h4>
+
+                <p data-i18n="step2Text">
+                    La cámara retráctil de 360° se despliega automáticamente
+                    para registrar el evento.
+                </p>
+
+            </div>
+
+            <div class="line"></div>
+
+            <div class="step">
+
+                <div class="circle">
+                    <i class="bi bi-phone-fill"></i>
+                </div>
+
+                <span class="number">03</span>
+
+                <h4 data-i18n="step3Title">Notifica</h4>
+
+                <p data-i18n="step3Text">
+                    Recibes una alerta instantánea en la aplicación con
+                    fotos, video y ubicación.
+                </p>
+
+            </div>
+
+            <div class="line"></div>
+
+            <div class="step">
+
+                <div class="circle">
+                    <i class="bi bi-cloud-check-fill"></i>
+                </div>
+
+                <span class="number">04</span>
+
+                <h4 data-i18n="step4Title">Guarda</h4>
+
+                <p data-i18n="step4Text">
+                    Toda la información queda almacenada de forma segura
+                    en la nube.
+                </p>
+
+            </div>
+
+            <div class="line"></div>
+
+            <div class="step">
+
+                <div class="circle">
+                    <i class="bi bi-shield-lock-fill"></i>
+                </div>
+
+                <span class="number">05</span>
+
+                <h4 data-i18n="step5Title">Protege</h4>
+
+                <p data-i18n="step5Text">
+                    Si no respondes, comparte automáticamente la ubicación
+                    con tu contacto de confianza.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!--=========================================
+SECTION 4 - GALERÍA
+==========================================-->
+
+<section class="gallery" id="galeria">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <span data-i18n="gallerySectionSpan">CONOCE MOTOGUARDIAN</span>
+
+            <h2 data-i18n="gallerySectionHeading">Diseñado para proteger en cualquier situación</h2>
+
+            <p data-i18n="gallerySectionText">
+                Cada detalle fue pensado para ofrecer máxima seguridad,
+                resistencia y tecnología inteligente.
+            </p>
+
+        </div>
+
+        <div class="row g-4">
+
+            <div class="col-lg-4 col-md-6">
+
+                <div class="gallery-card">
+
+                    <img src="img/instalacion.png" alt="Instalación">
+
+                    <div class="gallery-info">
+
+                        <h4 data-i18n="galleryCard1Title">Instalación Fácil</h4>
+
+                        <p data-i18n="galleryCard1Text">
+                            Se instala en pocos minutos sin modificar
+                            el sistema eléctrico de la motocicleta.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+
+                <div class="gallery-card">
+
+                    <img src="img/camara.png" alt="Cámara">
+
+                    <div class="gallery-info">
+
+                        <h4 data-i18n="galleryCard2Title">Cámara 360° Retráctil</h4>
+
+                        <p data-i18n="galleryCard2Text">
+                            Permanece oculta y solo aparece cuando detecta
+                            un evento sospechoso.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+
+                <div class="gallery-card">
+
+                    <img src="img/usb.png" alt="USB C">
+
+                    <div class="gallery-info">
+
+                        <h4 data-i18n="galleryCard3Title">Carga USB-C</h4>
+
+                        <p data-i18n="galleryCard3Text">
+                            Recarga rápida con batería de larga duración
+                            para meses de autonomía.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="col-lg-6">
+
+                <div class="gallery-card">
+
+                    <img src="img/agua.png" alt="Resistente">
+
+                    <div class="gallery-info">
+
+                        <h4 data-i18n="galleryCard4Title">Resistente al Agua y al Polvo</h4>
+
+                        <p data-i18n="galleryCard4Text">
+                            Certificación IP65 para soportar lluvia,
+                            polvo y condiciones extremas.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="col-lg-6">
+
+                <div class="gallery-card">
+
+                    <img src="img/app.png" alt="Aplicación">
+
+                    <div class="gallery-info">
+
+                        <h4 data-i18n="galleryCard5Title">Aplicación Inteligente</h4>
+
+                        <p data-i18n="galleryCard5Text">
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!--=========================================
+SECTION 5 - ESPECIFICACIONES
+==========================================-->
+
+<section class="specs" id="especificaciones">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <span data-i18n="specsSectionSpan">FICHA TÉCNICA</span>
+
+            <h2 data-i18n="specsSectionHeading">Especificaciones del MotoGuardian</h2>
+
+            <p data-i18n="specsSectionText">
+                Fabricado con materiales de alta calidad para ofrecer
+                máxima seguridad y durabilidad.
+            </p>
+
+        </div>
+
+        <div class="row align-items-center gy-5">
+
+            <div class="col-lg-6">
+
+                <img src="img/principal.png"
+                    class="img-fluid specs-img"
+                    alt="MotoGuardian">
+
+            </div>
+
+            <div class="col-lg-6">
+
+                <div class="spec-box">
+
+                    <div class="spec-item">
+                        <span data-i18n="specsModelLabel">Modelo</span>
+                        <strong data-i18n="specsModelValue">MG-01 Pro</strong>
+                    </div>
+
+                    <div class="spec-item">
+                        <span data-i18n="specsCameraLabel">Cámara</span>
+                        <strong data-i18n="specsCameraValue">360° Retráctil Full HD</strong>
+                    </div>
+
+                    <div class="spec-item">
+                        <span data-i18n="specsGpsLabel">GPS</span>
+                        <strong data-i18n="specsGpsValue">Tiempo Real</strong>
+                    </div>
+
+                    <div class="spec-item">
+                        <span data-i18n="specsConnectivityLabel">Conectividad</span>
+                        <strong data-i18n="specsConnectivityValue">Wi-Fi + Bluetooth + 4G</strong>
+                    </div>
+
+                    <div class="spec-item">
+                        <span data-i18n="specsBatteryLabel">Batería</span>
+                        <strong data-i18n="specsBatteryValue">Hasta 90 días</strong>
+                    </div>
+
+                    <div class="spec-item">
+                        <span data-i18n="specsChargeLabel">Carga</span>
+                        <strong data-i18n="specsChargeValue">USB Tipo C</strong>
+                    </div>
+
+                    <div class="spec-item">
+                        <span data-i18n="specsProtectionLabel">Protección</span>
+                        <strong data-i18n="specsProtectionValue">IP65</strong>
+                    </div>
+
+                    <div class="spec-item">
+                        <span data-i18n="specsWeightLabel">Peso</span>
+                        <strong data-i18n="specsWeightValue">280 g</strong>
+                    </div>
+
+                    <div class="spec-item">
+                        <span data-i18n="specsCompatibilityLabel">Compatibilidad</span>
+                        <strong data-i18n="specsCompatibilityValue">Todas las motocicletas</strong>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!--=========================================
+SECTION 7 - FOOTER
+==========================================-->
+
+<footer class="footer">
+
+    <div class="container">
+
+        <div class="row gy-5">
+
+            <!-- Información -->
+
+            <div class="col-lg-4">
+
+                <a href="#" class="footer-logo">
+
+                    <img src="img/logo.png" alt="MotoGuardian">
+
+                    <div>
+
+                        <h3>Moto<span>Guardian</span></h3>
+
+                        <small>Protección Inteligente</small>
+
+                    </div>
+
+                </a>
+
+                <p class="footer-text">
+
+                    MotoGuardian es el sistema inteligente diseñado para
+                    brindar seguridad, monitoreo y tranquilidad a todos los
+                    motociclistas. Tecnología avanzada para proteger tu moto
+                    las 24 horas del día.
+
+                </p>
+
+                <div class="social">
+
+                    <a href="#"><i class="bi bi-facebook"></i></a>
+
+                    <a href="#"><i class="bi bi-instagram"></i></a>
+
+                    <a href="#"><i class="bi bi-youtube"></i></a>
+
+                    <a href="#"><i class="bi bi-tiktok"></i></a>
+
+                    <a href="#"><i class="bi bi-whatsapp"></i></a>
+
+                </div>
+
+            </div>
+
+            <!-- Navegación -->
+
+            <div class="col-lg-2">
+
+                <h5>Explorar</h5>
+
+                <ul>
+
+                    <li><a href="#inicio">Inicio</a></li>
+
+                    <li><a href="#caracteristicas">Características</a></li>
+
+                    <li><a href="#funciona">Cómo Funciona</a></li>
+
+                    <li><a href="#galeria">Galería</a></li>
+
+                    <li><a href="#comprar">Comprar</a></li>
+
+                </ul>
+
+            </div>
+
+            <!-- Soporte -->
+
+            <div class="col-lg-3">
+
+                <h5>Soporte</h5>
+
+                <ul>
+
+                    <li><a href="#">Centro de Ayuda</a></li>
+
+                    <li><a href="#">Garantía</a></li>
+
+                    <li><a href="#">Política de Privacidad</a></li>
+
+                    <li><a href="#">Términos y Condiciones</a></li>
+
+                    <li><a href="#">Preguntas Frecuentes</a></li>
+
+                </ul>
+
+            </div>
+
+            <!-- Contacto -->
+
+            <div class="col-lg-3">
+
+                <h5 data-i18n="footerContactHeading">Contacto</h5>
+
+                <p>
+
+                    <i class="bi bi-geo-alt-fill"></i>
+
+                    <span data-i18n="footerLocation">Bogotá, Colombia</span>
+
+                </p>
+
+                <p>
+
+                    <i class="bi bi-envelope-fill"></i>
+
+                    <span data-i18n="footerEmail">contacto@motoguardian.com</span>
+
+                </p>
+
+                <p>
+
+                    <i class="bi bi-telephone-fill"></i>
+
+                    <span data-i18n="footerPhone">+57 300 000 0000</span>
+
+                </p>
+
+                <div class="payments">
+
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <hr>
+
+        <div class="copyright">
+
+            <p data-i18n="footerCopyright">© 2026 MotoGuardian. Todos los derechos reservados.</p>
+
+            <p data-i18n="footerTagline">Diseñado para proteger lo que más te mueve.</p>
+
+        </div>
+
+    </div>
+
+</footer>
+    <script>
+        const translations = {
+            en: {
+                navHome: 'Home',
+                navFeatures: 'Features',
+                navHowItWorks: 'How It Works',
+                navSpecs: 'Specifications',
+                navBuy: 'Buy Now',
+                heroSubtitle: 'SMART SECURITY FOR MOTORCYCLES',
+                heroTitle: 'SMART<br>PROTECTION<br>FOR YOUR BIKE',
+                heroBrand: 'MotoGuardian',
+                heroDescription: 'Detects theft attempts, records automatically with its 360° retractable camera, sends real-time alerts, and shares your location when you need it most.',
+                heroFeature1: 'Smart Alarm',
+                heroFeature2: '360° Retractable Camera',
+                heroFeature3: 'Real-Time GPS',
+                heroFeature4: 'Workshop Mode',
+                heroFeature5: 'Up to 3 Months Battery',
+                heroPriceLabel: 'Launch special price',
+                heroPriceAmount: '$249,900 COP',
+                heroPriceDiscount: '$299,900',
+                heroButtonBuy: 'Buy Now',
+                heroButtonWatch: 'Watch Video',
+                featuresSectionSpan: 'WHY CHOOSE MOTOGUARDIAN?',
+                featuresSectionHeading: 'Everything you need to protect your motorcycle',
+                featuresSectionText: 'Smart technology designed to give you security, peace of mind, and control from anywhere.',
+                featureCard1Title: 'Immediate Alert',
+                featureCard1Text: 'Detects movements, impacts, or theft attempts and sends an instant notification to your phone.',
+                featureCard2Title: '360° Retractable Camera',
+                featureCard2Text: 'The camera stays hidden and deploys automatically to record the surroundings.',
+                featureCard3Title: 'GPS Location',
+                featureCard3Text: 'Check your motorcycle’s exact location in real time from the mobile app.',
+                featureCard4Title: 'Workshop Mode',
+                featureCard4Text: 'Saves ride data, speed, and usage time when you leave the bike for maintenance.',
+                featureCard5Title: 'Smart Battery',
+                featureCard5Text: 'Up to three months of autonomy with fast USB-C charging and low power consumption.',
+                featureCard6Title: 'Cloud Backup',
+                featureCard6Text: 'Videos, events, and locations are stored securely for later review.',
+                howSectionSpan: 'SMART TECHNOLOGY',
+                howSectionHeading: 'How does MotoGuardian work?',
+                howSectionText: 'The whole process happens automatically to keep your motorcycle protected 24 hours a day.',
+                step1Title: 'Detect',
+                step1Text: 'Sensors identify impacts, vibrations, movement or tampering attempts.',
+                step2Title: 'Record',
+                step2Text: 'The 360° retractable camera deploys automatically to capture the event.',
+                step3Title: 'Notify',
+                step3Text: 'You receive an instant alert in the app with photos, video, and location.',
+                step4Title: 'Save',
+                step4Text: 'All information is stored securely in the cloud.',
+                step5Title: 'Protect',
+                step5Text: 'If you do not respond, it automatically shares the location with your trusted contact.',
+                gallerySectionSpan: 'MEET MOTOGUARDIAN',
+                gallerySectionHeading: 'Designed to protect in any situation',
+                gallerySectionText: 'Every detail was designed to offer maximum safety, durability, and smart technology.',
+                galleryCard1Title: 'Easy Installation',
+                galleryCard1Text: 'Installs in minutes without modifying the motorcycle’s electrical system.',
+                galleryCard2Title: '360° Retractable Camera',
+                galleryCard2Text: 'Stays hidden and appears only when a suspicious event is detected.',
+                galleryCard3Title: 'USB-C Charging',
+                galleryCard3Text: 'Fast recharge with long-lasting battery for months of autonomy.',
+                galleryCard4Title: 'Water and Dust Resistant',
+                galleryCard4Text: 'IP65 rating to withstand rain, dust, and extreme conditions.',
+                galleryCard5Title: 'Smart App',
+                galleryCard5Text: 'Control alerts, GPS location, videos, and device status from your phone.',
+                specsSectionSpan: 'TECHNICAL SHEET',
+                specsSectionHeading: 'MotoGuardian specifications',
+                specsSectionText: 'Built with high-quality materials to provide maximum security and durability.',
+                specsModelLabel: 'Model',
+                specsModelValue: 'MG-01 Pro',
+                specsCameraLabel: 'Camera',
+                specsCameraValue: '360° Retractable Full HD',
+                specsGpsLabel: 'GPS',
+                specsGpsValue: 'Real Time',
+                specsConnectivityLabel: 'Connectivity',
+                specsConnectivityValue: 'Wi-Fi + Bluetooth + 4G',
+                specsBatteryLabel: 'Battery',
+                specsBatteryValue: 'Up to 90 days',
+                specsChargeLabel: 'Charge',
+                specsChargeValue: 'USB Type C',
+                specsProtectionLabel: 'Protection',
+                specsProtectionValue: 'IP65',
+                specsWeightLabel: 'Weight',
+                specsWeightValue: '280 g',
+                specsCompatibilityLabel: 'Compatibility',
+                specsCompatibilityValue: 'All motorcycles',
+                footerContactHeading: 'Contact',
+                footerLocation: 'Bogotá, Colombia',
+                footerEmail: 'contact@motoguardian.com',
+                footerPhone: '+57 300 000 0000',
+                footerCopyright: '© 2026 MotoGuardian. All rights reserved.',
+                footerTagline: 'Designed to protect what moves you most.'
+            },
+            es: {}
+        };
+
+        const getTextValue = (element) => {
+            if (element.tagName.toLowerCase() === 'h1') {
+                return element.innerHTML.trim();
+            }
+            return element.textContent.trim();
+        };
+
+        const setTextValue = (element, text) => {
+            if (!text) {
+                return;
+            }
+            if (element.tagName.toLowerCase() === 'h1') {
+                element.innerHTML = text;
+                return;
+            }
+            const textNodes = Array.from(element.childNodes).filter((node) => node.nodeType === Node.TEXT_NODE);
+            if (textNodes.length) {
+                textNodes[textNodes.length - 1].textContent = ' ' + text;
+            } else {
+                element.textContent = text;
+            }
+        };
+
+        document.querySelectorAll('[data-i18n]').forEach((element) => {
+            const key = element.getAttribute('data-i18n');
+            translations.es[key] = getTextValue(element);
+        });
+
+        const translator = (lang) => {
+            document.querySelectorAll('[data-i18n]').forEach((element) => {
+                const key = element.getAttribute('data-i18n');
+                const text = translations[lang][key];
+                setTextValue(element, text);
+            });
+        };
+
+        document.getElementById('langToggle').addEventListener('click', () => {
+            const currentLang = document.documentElement.lang || 'es';
+            const nextLang = currentLang === 'es' ? 'en' : 'es';
+            document.documentElement.lang = nextLang;
+            document.getElementById('langToggle').textContent = nextLang.toUpperCase();
+            translator(nextLang);
+        });
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
